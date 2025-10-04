@@ -1,0 +1,146 @@
+/* การตั้งค่าพื้นฐาน */
+body {
+    margin: 0;
+    font-family: sans-serif;
+   background: linear-gradient(to right, #003dad, #8981ff, #da72fa);
+}
+
+/* 1. สไตล์สำหรับแถบเมนูหลัก (Navbar) */
+.navbar {
+    display: flex; /* ใช้ Flexbox ในการจัดเรียงลูกๆ (โลโก้, ค้นหา, เมนู) */
+    justify-content: space-between; /* กระจายองค์ประกอบไปคนละฝั่ง */
+    align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+    background-color: #333333; /* สีพื้นหลังแถบเมนู */
+    color: white;
+    padding: 10px 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* สไตล์สำหรับโลโก้ */
+.logo img {
+    height: 40px; /* กำหนดขนาดความสูงของโลโก้ */
+    display: block;
+}
+
+/* 2. สไตล์สำหรับช่องค้นหา */
+.search-container {
+    display: flex;
+    flex-grow: 1; /* ให้ช่องค้นหามีพื้นที่กว้างขึ้น */
+    max-width: 400px;
+    margin: 0 30px;
+}
+
+.search-container input[type="search"] {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px 0 0 4px; /* มุมมนเฉพาะด้านซ้าย */
+    flex-grow: 1;
+    font-size: 16px;
+}
+
+.search-container button {
+    padding: 8px 15px;
+    background-color: #ff6600; /* สีปุ่มค้นหา */
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0; /* มุมมนเฉพาะด้านขวา */
+    cursor: pointer;
+}
+
+/* 3. สไตล์สำหรับเมนูลิงก์ด้านขวา */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    font-size: 16px;
+}
+
+/* 4. สไตล์สำหรับรูปโปรไฟล์ **สำคัญ** */
+.profile-avatar {
+    width: 40px;  /* กำหนดความกว้างและความสูงเท่ากัน */
+    height: 40px;
+    object-fit: cover; /* ทำให้รูปภาพไม่ผิดสัดส่วนเมื่อถูกตัด */
+    
+    /* โค้ดสำคัญในการทำให้เป็นวงกลม */
+    border-radius: 50%; 
+    
+    border: 2px solid white; /* เพิ่มขอบสีขาวให้ดูเด่นขึ้น */
+    display: block;
+    transition: opacity 0.2s; /* เพิ่ม Animation เล็กน้อย */
+}
+
+.profile-avatar:hover {
+    opacity: 0.8;
+}
+
+/* จัดวางลิงก์และรูปโปรไฟล์ให้อยู่ในแถวเดียวกัน */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* ระยะห่างระหว่างลิงก์ */
+}
+
+.box {
+    display: block;
+
+}
+.content-wrapper {
+  width: 70%;          /* กำหนดความกว้างเท่ารูป */
+  margin: 0 auto;      /* จัดกลาง */
+  border-radius: 10px; /* ถ้าอยากให้มุมมนเหมือนรูป */
+}
+
+.images1 {
+  display: block;
+  width: 100%;   /* เต็มขอบ wrapper */
+  height: auto;
+  border-radius: 10px;
+}
+
+.container {
+  margin-top: 20px;
+  text-align: left; /* ปรับเป็น left ถ้าอยากชิดซ้าย */
+}
+
+.section-title {
+  font-size: 20px;
+  color: #ddd;
+  font-weight: bold;
+  border: 2px solid #ffffff;
+  display: inline-block;
+  padding: 5px 10px;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* ปรับจำนวนคอลัมน์อัตโนมัติ */
+  gap: 20px; /* ระยะห่างระหว่างสินค้า */
+}
+
+.product-card {
+  border-radius: 20px;
+  border: 2px solid #000000;
+  padding: 10px;
+  text-align: center;
+  background: #ffffff;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  border-color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.price {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #222;
+}
+

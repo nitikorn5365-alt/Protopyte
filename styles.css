@@ -1,0 +1,224 @@
+/* ตั้งค่าพื้นฐานและฟอนต์ */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #003dad, #8981ff, #da72fa);
+    color: #333;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* คอนเทนเนอร์หลัก */
+.main-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* การจัดวางแบบ Grid 2 คอลัมน์ */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* คอลัมน์ซ้าย 1 ส่วน คอลัมน์ขวา 2 ส่วน */
+    gap: 20px;
+}
+
+/* สไตล์ของการ์ด (กล่องสีขาว) */
+.card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ----- คอลัมน์ซ้าย ----- */
+
+.profile-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* การ์ดโปรไฟล์ */
+.profile-card {
+    text-align: center;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f0f0f0;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.profile-card .user-status {
+    color: #888;
+    margin-top: 5px;
+}
+
+/* ส่วนอัปโหลดไฟล์ */
+.upload-section {
+    margin-top: 20px;
+}
+
+.file-input {
+    display: none; /* ซ่อน input file เริ่มต้น */
+}
+
+.file-label {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.upload-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-left: 10px;
+}
+
+.upload-btn:hover {
+    background-color: #0056b3;
+}
+
+/* การ์ดโซเชียล */
+.social-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.social-card li {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.social-card li:last-child {
+    border-bottom: none;
+}
+
+.social-icon {
+    font-size: 1.8em;
+    color: #555;
+    margin-right: 15px;
+}
+
+/* ไอคอนแก้ไขและลบ */
+.actions {
+    margin-left: auto; /* ดันไอคอนไปทางขวา */
+    display: flex;
+    gap: 15px;
+    color: #aaa;
+}
+
+.actions i {
+    cursor: pointer;
+}
+.actions i:hover {
+    color: #333;
+}
+
+
+/* ----- คอลัมน์ขวา ----- */
+
+.profile-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* การ์ดข้อมูล */
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item .label {
+    font-weight: bold;
+    color: #555;
+}
+
+.info-item .value {
+    color: #333;
+}
+
+.action-icon {
+    color: #aaa;
+    cursor: pointer;
+}
+.action-icon:hover {
+    color: #333;
+}
+
+/* การ์ดคำอธิบาย */
+.description-card h3 {
+    margin-top: 0;
+}
+.description-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.description-content p {
+    margin: 0;
+    flex-grow: 1;
+}
+
+.top-nav {
+    max-width: 1200px;
+    margin: 0 auto 15px auto; /* จัดให้อยู่กึ่งกลางและมีระยะห่างด้านล่าง */
+    display: flex;
+    justify-content: space-between; /* จัดให้ปุ่มอยู่คนละฝั่ง */
+    align-items: center;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.2); /* สีพื้นหลังโปร่งแสง */
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.4); /* ทำให้สว่างขึ้นเมื่อเมาส์ชี้ */
+}
+
+.nav-btn i {
+    margin-right: 5px; /* ระยะห่างระหว่างไอคอนกับข้อความ */
+}
+
+.logout-btn i {
+    margin-right: 0;
+    margin-left: 5px;
+}
